@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title> Kezas Website </title>
+ <meta name="description" content="Mini Project">
+ <meta name="author" content="Keza">
+ <meta name="keywords" content="Login, Register, Form">
+
+</head>
+
+<body style="background-color: antiquewhite;">
+
+<h1 style="background-color: gray;""> Kezas Website</h1>
+
+<br>
+
+<div>
+<a href="Login.html" target="_self" style="border: 0cm; background-color: greenyellow"> Login </a>
+</div>
+<br>
+<div>
+<a href="Register.html" target="_self" style="background-color: rgb(33, 216, 230); color: black;"> Register </a>
+</div>
+
+
+
+
+</body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>
+
